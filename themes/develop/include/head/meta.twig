@@ -11,6 +11,8 @@
 </title>
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+{# Safari の適応型ダークモードによる自動配色変換を防ぐ #}
+<meta name="color-scheme" content="light only" />
 {{ include('/include/head/robots.twig') }}
 <meta property="og:url" content="{{ PERMALINK }}" />
 <meta property="og:site_name" content="{{ ROOT_BLOG_NAME }}" />
