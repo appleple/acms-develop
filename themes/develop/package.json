@@ -58,7 +58,7 @@
     "smartphoto": "^2.1.18"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "4.70.2",
+    "@rollup/rollup-linux-x64-gnu": "5.2.1",
     "@tailwindcss/oxide-linux-x64-gnu": "^4.2.4",
     "lightningcss-linux-x64-gnu": "^1.33.0"
   }
